@@ -14,7 +14,7 @@ public class DbConnection {
 
         try {
 
-            connection = DriverManager.getConnection("jdbc:mysql://localhost:3306/cafe_db","root","mydba1");
+            connection = DriverManager.getConnection("jdbc:mysql://localhost:3306/cafe_db","root","xxxx");
 
         } catch (SQLException ex) {
 
