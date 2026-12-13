@@ -33,9 +33,3 @@ Le code est organisé en plusieurs packages et classes afin de séparer les diff
 - Modifier les informations d'un produit.
 - Supprimer un produit.
 - Vider les champs de saisie.
-
-## Améliorations futures
-
-- Ajouter une fonctionnalité de recherche de produits.
-- Améliorer le design de l'interface graphique.
-- Ajouter une gestion des catégories.
